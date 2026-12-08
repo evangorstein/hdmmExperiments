@@ -49,7 +49,7 @@ y_cent = (y .- mean(y))./std(y) # center and scale response to match the model f
 # Run the following if you haven't already fit the models
 
 control = Control()
-control.trace = 3
+control.trace = true
 control.tol = 1e-2
 Random.seed!(1234)
 

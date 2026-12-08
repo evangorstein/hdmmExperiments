@@ -46,7 +46,7 @@ for cor in X_cor
         # Replace rs with lr for log ratio data instead
         file_path = "data/OTU/spring/data$(cor)_$(j).csv"
         df = CSV.read(file_path, DataFrame)
-        df = Matrix(df)
+        df = Matrix(df);
 
         # Loop through all simulation settings
         for set in settings

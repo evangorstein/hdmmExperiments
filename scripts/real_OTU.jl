@@ -8,7 +8,7 @@ using RCall
 using Random
 
 # get data
-# note that response y is square root of age and the design matrix is normalized with centered log-ratio transformation
+# note that response y is log of age and the design matrix is normalized with centered log-ratio transformation
 data_dir = "data/real/OTU"
 d = CSV.read("$data_dir/normalized_data.csv", DataFrame)
 otu_taxonomies = CSV.read("$data_dir/final_taxonomies.csv", DataFrame)
